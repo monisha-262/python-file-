@@ -1,0 +1,51 @@
+Math Module – Calculator
+import math
+
+num = int(input("Enter a number: "))
+
+print("Square Root:", math.sqrt(num))
+print("Factorial:", math.factorial(num))
+print("Ceiling Value:", math.ceil(num))
+print("Floor Value:", math.floor(num))
+
+
+Random Module – Number Guessing
+
+import random
+
+number = random.randint(1, 50)
+
+while True:
+    guess = int(input("Guess a number between 1 and 50: "))
+
+    if guess > number:
+        print("Too High")
+
+    elif guess < number:
+        print("Too Low")
+
+    else:
+        print("Congratulations! You guessed correctly.")
+        break
+
+
+DateTime Module – Age Calculator
+
+
+from datetime import date, datetime
+
+dob = input("Enter your date of birth (DD-MM-YYYY): ")
+
+birth_date = datetime.strptime(dob, "%d-%m-%Y").date()
+
+today = date.today()
+
+age = today.year - birth_date.year
+
+if (today.month, today.day) < (birth_date.month, birth_date.day):
+    age -= 1
+
+print("Date of Birth:", birth_date.strftime("%d-%m-%Y"))
+print("Your Age:", age, "years")
+
+
