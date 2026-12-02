@@ -1,4 +1,4 @@
-
+List Index Handling
 students = ["Arun", "Bala", "Chitra", "David", "Priya"]
 
 try:
@@ -13,6 +13,7 @@ except IndexError:
     print("Invalid index! Please enter index between 0 and 4.")
 
 
+Student Details
 
 name = input("Enter student name: ")
 age = input("Enter student age: ")
@@ -36,7 +37,7 @@ print(file.read())
 file.close()
 
 
-
+Multiple Lines
 sentences = [
     "Python is a programming language.",
     "Python is easy to learn.",
