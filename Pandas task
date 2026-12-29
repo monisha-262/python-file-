@@ -1,0 +1,17 @@
+# First 5 rows
+print(df.head())
+
+# Last 5 rows
+print(df.tail())
+
+# Number of rows and columns
+print(df.shape)
+
+# Statistical information
+print(df.describe())
+
+# Select using labels
+print(df.loc[0:4, ['Region', 'Product', 'Category']])
+
+# Select using positions
+print(df.iloc[0:5, 2:5])
